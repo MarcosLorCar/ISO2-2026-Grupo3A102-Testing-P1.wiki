@@ -11,7 +11,7 @@ What has been done in Problem 1 (Parking), with its date and where to find it. N
 | 23/11/2026 | T1 Maven skeleton (`pom.xml` with JUnit, Surefire, JaCoCo) and CI workflow merged into `develop` | Marcos, approved by Ignacio | [#5](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/5) |
 | 23/11/2026 | `AGENTS.md`, `CLAUDE.md`, `DECISIONS.md` (D-001–D-011) and `doc/plans/TEMPLATE.md` merged into `develop` | Marcos, approved by Ignacio | [#7](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/7) |
 | 23/11/2026 | PR opened for D-012 (SOLID principles) and `README.md` with table Q (Q1–Q5) | Marcos | [#9](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/9) |
-| 23/11/2026 | [[Time tracking]] page added to the wiki with initial Pair 1 hours (1.50 h) | Marcos, Ignacio | [Time tracking](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/wiki/Time-tracking) |
+| 23/11/2026 | [[Time tracking]] page added to the wiki with initial Pair 1 hours (3.00 h: 1.50 h each) | Marcos, Ignacio | [Time tracking](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/wiki/Time-tracking) |
 
 ## Pending
 
