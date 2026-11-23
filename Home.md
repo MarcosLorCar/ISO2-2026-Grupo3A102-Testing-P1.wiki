@@ -20,4 +20,5 @@ All the T2 issues of the team are in the main repository: [#155](https://github.
 |---|---|
 | [[Planning]] | Plan to follow, tasks of Step 1, dates and how we work |
 | [[Traceability]] | What has been done, when, by whom, and what is pending |
+| [[Time tracking]] | Real hours worked per task, step and member |
 | [[Test reports]] | Surefire and JaCoCo results of Step 3 (filled in by Pair 3) |

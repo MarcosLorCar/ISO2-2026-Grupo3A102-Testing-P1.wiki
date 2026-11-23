@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Planning]]
 - [[Traceability]]
+- [[Time tracking]]
 - [[Test reports]]
 
 ### Links
