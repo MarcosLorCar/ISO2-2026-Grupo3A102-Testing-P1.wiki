@@ -12,11 +12,15 @@ What has been done in Problem 1 (Parking), with its date and where to find it. N
 | 23/11/2026 | `AGENTS.md`, `CLAUDE.md`, `DECISIONS.md` (D-001–D-011) and `doc/plans/TEMPLATE.md` merged into `develop` | Pair 1 (Marcos, Ignacio) | [#7](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/7) |
 | 23/11/2026 | D-012 (SOLID principles) and `README.md` with table Q (Q1–Q5) merged into `develop` | Pair 1 (Marcos, Ignacio) | [#9](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/9) |
 | 23/11/2026 | [[Time tracking]] page added to the wiki with initial Pair 1 hours (3.00 h: 1.50 h each) | Pair 1 (Marcos, Ignacio) | [Time tracking](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/wiki/Time-tracking) |
+| 24/11/2026 | T2 Domain and parking rules (`ParkingStay`, `ParkingFeeCalculator`, README *Methods to test*) merged into `develop` | Pair 1 (Ignacio, reviewed by Marcos) | [#3](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/3), [#10](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/10) |
+| 24/11/2026 | T3 Console interface (`ParkingConsole`, `Main`, README *Run the program*) merged into `develop` | Pair 1 (Marcos, reviewed by Ignacio) | [#4](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/4), [#11](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/11) |
+| 24/11/2026 | Step 1 completed and frozen on `develop` (`29042af`, D-007); issues `#1` and `#156` closed; Step 2 (`#12`) and Step 3 (`#13`) issues created and Pair 2 notified on `#157` | Pair 1 (Marcos, Ignacio) | [#1](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/1), [#156](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/156), [#12](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/12), [#13](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/13), [#157](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/157) |
+| 24/11/2026 | [[Time tracking]] updated with Step 1 completion hours (+1.00 h for Pair 1: 0.50 h each; total 4.00 h) | Pair 1 (Marcos, Ignacio) | [Time tracking](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/wiki/Time-tracking) |
 
 ## Pending
 
 | What | Who | Link |
 |---|---|---|
 | Accept repository invitations (`IsmaelCaballero`, `JavierVilla5`, `RodrigoMunozMartin`) | Each invitee | — |
-| T2 Domain and parking rules | Ignacio | [#3](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/3) |
-| T3 Console interface | Marcos | [#4](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/4) |
+| Step 2 – Test design (`ISO2-2026-Grupo3A102-Testing-P1.pdf`) | Pair 2 (Adam, Javier) | [#12](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/12), [#157](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/157) |
+| Step 3 – JUnit tests (≥ 80 % coverage, [[Test reports]], PR `develop` → `main`) | Pair 3 (Denis, Rodrigo, David) | [#13](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/13), [#158](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/158) |
