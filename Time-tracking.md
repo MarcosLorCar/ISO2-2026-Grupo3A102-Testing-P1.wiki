@@ -1,6 +1,6 @@
 # Time tracking
 
-Real hours worked on Problem 1 (*Parking*, ET.02.02), recorded per task, step and member. All three pairs update this page as they complete their tasks.
+Real hours worked on Problem 1 (*Parking*, ET.02.02), recorded per task, step and member. All three pairs update this page as they complete their tasks. Hours marked *(approx.)* are estimates made on 29/11/2026 from the dates of the commits and pull requests.
 
 ## Task log
 
@@ -10,6 +10,7 @@ Real hours worked on Problem 1 (*Parking*, ET.02.02), recorded per task, step an
 | 23/11/2026 | Ignacio Romero Torres | Step 1 – Program | Repository setup, design decisions (Q1–Q5, D-001–D-012), PR reviews/approvals (`#5`, `#7`, `#9`) and T1/Step 1 coordination | [#1](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/1), [#5](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/5), [#7](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/7), [#9](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/9) | 1.50 |
 | 24/11/2026 | Ignacio Romero Torres | Step 1 – Program | T2 Domain and parking rules (`ParkingStay`, `ParkingFeeCalculator`, README *Methods to test*) and PR `#11` review/approval | [#3](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/3), [#10](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/10), [#11](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/11) | 0.50 |
 | 24/11/2026 | Marcos Loro Carrasco | Step 1 – Program | PR `#10` review/approval, T3 Console interface (`ParkingConsole`, `Main`, README *Run the program*), Step 1 closure and handoff to Pair 2 | [#1](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/1), [#4](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/4), [#10](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/10), [#11](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/11), [#12](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/12), [#13](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/13) | 0.50 |
+| 29/11/2026 | David Calzado Olmo | Step 3 – JUnit tests | 52 JUnit tests, coverage and [[Test reports]] | [#15](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/15), [#16](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/16) | 2.00 *(approx.)* |
 
 ## Summary by step
 
@@ -17,8 +18,8 @@ Real hours worked on Problem 1 (*Parking*, ET.02.02), recorded per task, step an
 |---|---|---|
 | Step 1 – Program | Pair 1 (Marcos, Ignacio) | 4.00 |
 | Step 2 – Test design | Pair 2 (Adam, Javier) | 0.00 |
-| Step 3 – JUnit tests | Pair 3 (Denis, Rodrigo, David) | 0.00 |
-| **Total** | | **4.00** |
+| Step 3 – JUnit tests | Pair 3 (Denis, Rodrigo, David) | 2.00 |
+| **Total** | | **6.00** |
 
 ## Summary by member
 
@@ -30,5 +31,5 @@ Real hours worked on Problem 1 (*Parking*, ET.02.02), recorded per task, step an
 | Javier Villanueva Crespo | Pair 2 | — | 0.00 | — | 0.00 |
 | Denis-Alexandru Ionescu Telibasa | Pair 3 | — | — | 0.00 | 0.00 |
 | Rodrigo Muñoz Martín | Pair 3 | — | — | 0.00 | 0.00 |
-| David Calzado Olmo | Pair 3 | — | — | 0.00 | 0.00 |
-| **Total** | | **4.00** | **0.00** | **0.00** | **4.00** |
+| David Calzado Olmo | Pair 3 | — | — | 2.00 | 2.00 |
+| **Total** | | **4.00** | **0.00** | **2.00** | **6.00** |
