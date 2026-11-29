@@ -4,7 +4,7 @@ Results of the JUnit tests of Step 3, filled in by **Pair 3** (Denis, Rodrigo, D
 
 *Why this page:* the statement asks for the testing report results in the wiki of each project.
 
-**Date:** 29/11/2026 · **Branch and commit:** `hotfix/junit-tests`, [`509b33e`](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/commit/509b33e) · **Pull request:** *pending*
+**Date:** 29/11/2026 · **Branch and commit:** `hotfix/junit-tests`, [`509b33e`](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/commit/509b33e) · **Pull request:** [#15](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/15)
 
 ## Surefire (target/surefire-reports)
 
