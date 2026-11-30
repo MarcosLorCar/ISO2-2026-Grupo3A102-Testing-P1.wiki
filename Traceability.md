@@ -19,9 +19,4 @@ What has been done in Problem 1 (Parking), with its date and where to find it. N
 | 28/11/2026 | Step 2 completed: test design (`TW.02.01-test-design.md` and `ISO2-2026-Grupo3A102-Testing-P1.pdf`, 52 cases) merged into `develop` (`efb4d38`); Q1 confirmed by Pair 1; `#12` and `#157` closed; Pair 3 notified on `#158` | Pair 2 (Adam, Javier), approved by Marcos | [#14](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/14), [#12](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/12), [#157](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/157), [#158](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/158) |
 | 29/11/2026 | Step 3: 52 JUnit tests on `hotfix/junit-tests`, 100 % line coverage and [[Test reports]] filled in; merged into `develop`, approved and merged by Ignacio | Pair 3 (Denis, Rodrigo, David) | [#15](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/15) · [#13](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/issues/13) |
 | 29/11/2026 | Final pull request `develop` → `main`, approved and merged by Ignacio: Problem 1 is finished | Pair 3 | [#16](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/16) |
-
-## Pending
-
-| What | Who | Link |
-|---|---|---|
-| Accept the invitation to the repository | Rodrigo | — |
+| 30/11/2026 | Rodrigo accepted the invitation to the repository | Rodrigo | — |
