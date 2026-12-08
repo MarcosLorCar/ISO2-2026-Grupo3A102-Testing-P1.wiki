@@ -30,7 +30,8 @@ All AI tools used are cloud-hosted services, so their quantization is **not disc
 | Step 1 – Program | Ignacio Romero Torres (`igrt08-uclm`) | Mainly manual; DeepSeek via `freellmapi` | DeepSeek (free API via `freellmapi`) | Not disclosed | Manual implementation and occasional checks |
 | Step 2 – Test design | Adam Gouram (`AdamGouram`) | Claude Code, Codex, Antigravity | Cloud Claude (Opus 5.5 / Sonnet 5.5); GPT-6.2-sol (Codex); Gemini 4 Neon (Antigravity) | Not disclosed | Designing equivalence classes, boundary values, test tables, and PDF |
 | Step 2 – Test design | Javier Villanueva (`JavierVilla5`) | Claude Code | Cloud Claude (Opus 5.5 / Sonnet 5.5) | Not disclosed | Designing equivalence classes, boundary values, test tables, and PDF |
-| Step 3 – JUnit tests | Rodrigo Muñoz (`RodrigoMunozMartin`), David Calzado (`DavidCOAlmagro`) | Claude Code | Cloud Claude (Opus 5.5 / Sonnet 5.5 / Haiku 5.5) | Not disclosed | Generating JUnit tests from the test design and verifying JaCoCo coverage |
+| Step 3 – JUnit tests | David Calzado (`DavidCOAlmagro`) | Claude Code | Cloud Claude (Opus 5.5 / Sonnet 5.5 / Haiku 5.5) | Not disclosed | Generating JUnit tests from the test design and verifying JaCoCo coverage |
+| Step 3 – JUnit tests | Rodrigo Muñoz (`RodrigoMunozMartin`) | Claude Code | Cloud Claude (Opus 5.5) | Not disclosed | Follow-up of Pair 3 work only |
 | Support (any step) | David Calzado (`DavidCOAlmagro`) | Codex | GPT-6.2-sol | Not disclosed | Supporting tasks and review of the repository and the T2 document |
 
 ## Pages
