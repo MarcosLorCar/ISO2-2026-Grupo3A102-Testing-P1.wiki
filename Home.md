@@ -27,7 +27,7 @@ All AI tools used are cloud-hosted services, so their quantization is **not disc
 | Step | Member | Tool | Model(s) | Quantization | Purpose |
 |---|---|---|---|---|---|
 | Step 1 – Program | Marcos Loro Carrasco (`MarcosLorCar`) | Antigravity | Cloud Gemini (Gemini 4 Neon / Hydrogen) | Not disclosed | Drafting the Parking program structure and CLI |
-| Step 1 – Program | Ignacio Romero Torres (`igrt08-uclm`) | Mainly manual; `freellmapi` | Free cloud models (e.g. DeepSeek) | Not disclosed | Manual implementation and occasional checks |
+| Step 1 – Program | Ignacio Romero Torres (`igrt08-uclm`) | Mainly manual; DeepSeek via `freellmapi` | DeepSeek (free API via `freellmapi`) | Not disclosed | Manual implementation and occasional checks |
 | Step 2 – Test design | Adam Gouram (`AdamGouram`), Javier Villanueva (`JavierVilla5`) | Claude Code | Cloud Claude (Opus 5.5 / Sonnet 5.5) | Not disclosed | Designing equivalence classes, boundary values, test tables, and PDF |
 | Step 3 – JUnit tests | Denis Ionescu (`DenisIonescu`), Rodrigo Muñoz (`RodrigoMunozMartin`), David Calzado (`DavidCOAlmagro`) | Claude Code | Cloud Claude (Opus 5.5 / Sonnet 5.5 / Haiku 5.5) | Not disclosed | Generating JUnit tests from the test design and verifying JaCoCo coverage |
 | Support (any step) | David Calzado (`DavidCOAlmagro`) | Codex | GPT-6.2-sol | Not disclosed | Supporting tasks and review of the repository and the T2 document |
