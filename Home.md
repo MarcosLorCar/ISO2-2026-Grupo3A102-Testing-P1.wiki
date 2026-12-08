@@ -26,7 +26,7 @@ All AI tools used are cloud-hosted services, so their quantization is **not disc
 
 | Step | Member | Tool | Model(s) | Quantization | Purpose |
 |---|---|---|---|---|---|
-| Step 1 – Program | Marcos Loro Carrasco (`MarcosLorCar`) | Antigravity | Cloud Gemini (Gemini 4 Neon / Hydrogen) | Not disclosed | Drafting the Parking program structure and CLI |
+| Step 1 – Program | Marcos Loro Carrasco (`MarcosLorCar`) | Antigravity, Codex | Cloud Gemini (Gemini 4 Neon / Hydrogen); GPT-6.2 Astra (Codex) | Not disclosed | Drafting the Parking program structure and CLI, and reviewing documentation/release updates |
 | Step 1 – Program | Ignacio Romero Torres (`igrt08-uclm`) | Mainly manual; DeepSeek via `freellmapi` | DeepSeek (free API via `freellmapi`) | Not disclosed | Manual implementation and occasional checks |
 | Step 2 – Test design | Adam Gouram (`AdamGouram`) | Claude Code, Codex, Antigravity | Cloud Claude (Opus 5.5 / Sonnet 5.5); GPT-6.2-sol (Codex); Gemini 4 Neon (Antigravity) | Not disclosed | Designing equivalence classes, boundary values, test tables, and PDF |
 | Step 2 – Test design | Javier Villanueva (`JavierVilla5`) | Claude Code | Cloud Claude (Opus 5.5 / Sonnet 5.5) | Not disclosed | Designing equivalence classes, boundary values, test tables, and PDF |
